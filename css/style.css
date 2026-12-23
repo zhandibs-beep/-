@@ -1,0 +1,58 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:#f6f5fc;color:#1f1d2b;min-height:100vh}
+header{background:#fff;padding:18px 40px;display:flex;align-items:center;gap:12px;box-shadow:0 1px 0 #eceaf6}
+.logo{width:40px;height:40px;border-radius:10px;background:#5b3df5;color:#fff;display:grid;place-items:center;font-size:22px;font-weight:700}
+header h1{font-size:22px}
+header a{color:inherit;text-decoration:none;display:flex;align-items:center;gap:12px}
+main{max-width:980px;margin:36px auto;padding:0 20px}
+.card{background:#fff;border-radius:20px;padding:36px;box-shadow:0 8px 30px rgba(91,61,245,.07);animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+h2{font-size:26px;margin-bottom:8px}
+.muted{color:#77738c}
+.disc-list{display:grid;gap:14px;margin:26px 0}
+.option{display:flex;align-items:center;gap:16px;width:100%;text-align:left;background:#fff;border:1.5px solid #e6e3f3;border-radius:14px;padding:16px 20px;font-size:17px;cursor:pointer;transition:.15s;font-family:inherit;color:inherit}
+.option:hover{border-color:#b9aefb;background:#faf9ff}
+.option.sel{border-color:#5b3df5;background:#f1eeff}
+.radio{flex:none;width:22px;height:22px;border-radius:50%;border:2px solid #cfcbe0;position:relative}
+.sel .radio{border-color:#5b3df5}
+.sel .radio:after{content:"";position:absolute;inset:3px;border-radius:50%;background:#5b3df5}
+.option small{margin-left:auto;color:#77738c}
+.btn{border:none;border-radius:12px;padding:14px 26px;font-size:17px;font-weight:600;cursor:pointer;font-family:inherit;transition:.15s;text-decoration:none;display:inline-block}
+.btn.primary{background:#5b3df5;color:#fff}
+.btn.primary:hover{background:#4a2ee0}
+.btn.primary:disabled{background:#c9c0fb;cursor:default}
+.btn.ghost{background:#f0eef8;color:#1f1d2b}
+.btn.ghost:hover{background:#e5e2f3}
+.btn.ghost:disabled{opacity:.5;cursor:default}
+.top{display:flex;align-items:center;gap:20px;margin-bottom:22px}
+.bar{flex:1;height:10px;background:#e6e3f3;border-radius:10px;overflow:hidden}
+.bar div{height:100%;background:#5b3df5;border-radius:10px;transition:width .3s}
+.badge{display:inline-block;background:#ece8ff;color:#5b3df5;padding:7px 16px;border-radius:20px;font-weight:600;margin-bottom:16px}
+.question{font-size:24px;line-height:1.35;margin-bottom:24px}
+.answers{display:grid;gap:12px}
+.nav{display:flex;justify-content:space-between;align-items:center;margin-top:28px;gap:12px}
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin-top:24px}
+.dots span{width:28px;height:28px;border-radius:8px;background:#f0eef8;font-size:12px;display:grid;place-items:center;cursor:pointer;color:#77738c}
+.dots span.done{background:#d9d1ff;color:#3a24b8}
+.dots span.cur{outline:2px solid #5b3df5}
+.ring{width:200px;height:200px;margin:20px auto;position:relative}
+.ring svg{transform:rotate(-90deg)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:44px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px 0}
+.stat{background:#f6f5fc;border-radius:14px;padding:18px;text-align:center}
+.stat b{display:block;font-size:30px}
+.center{text-align:center}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+#reviewBox{margin-top:28px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.chip{border:1.5px solid #e6e3f3;background:#fff;border-radius:20px;padding:8px 16px;font-size:15px;cursor:pointer;font-family:inherit}
+.chip.on{background:#5b3df5;border-color:#5b3df5;color:#fff}
+.rv{margin-bottom:16px;padding:26px;border-left:6px solid #cfcbe0}
+.rv.right{border-left-color:#22a06b}.rv.wrong{border-left-color:#e5484d}
+.rv-head{display:flex;justify-content:space-between;align-items:center}
+.rv-st{font-weight:600}.rv-st.right{color:#22a06b}.rv-st.wrong{color:#e5484d}.rv-st.skip{color:#77738c}
+.rv-q{font-size:19px;font-weight:600;margin-bottom:14px;line-height:1.35}
+.rv-a{border:1.5px solid #eceaf6;border-radius:12px;padding:11px 16px;margin-top:8px;display:flex;gap:12px;align-items:center}
+.rv-a small{margin-left:auto;font-weight:600;white-space:nowrap}
+.rv-a.ok{background:#e8f7ef;border-color:#22a06b}.rv-a.ok small{color:#22a06b}
+.rv-a.bad{background:#fdecec;border-color:#e5484d}.rv-a.bad small{color:#e5484d}

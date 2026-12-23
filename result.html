@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ExamTrainer</title><link rel="stylesheet" href="css/style.css"></head><body><header><a href="index.html"><div class="logo">✓</div><h1>ExamTrainer</h1></a></header>
+<main><div class="card center"><h2>Результат теста</h2><p class="muted" id="disc"></p>
+<div class="ring"><svg width="200" height="200"><circle cx="100" cy="100" r="85" fill="none" stroke="#eeeaf8" stroke-width="16"/><circle id="arc" cx="100" cy="100" r="85" fill="none" stroke-width="16" stroke-linecap="round" stroke-dasharray="534" stroke-dashoffset="534" style="transition:stroke-dashoffset 1s ease"/></svg><b id="pct"></b></div>
+<h3 id="msg"></h3>
+<div class="stats"><div class="stat"><b id="right" style="color:#22a06b"></b>Правильных</div><div class="stat"><b id="wrong" style="color:#e5484d"></b>Неправильных</div><div class="stat"><b id="skip" style="color:#77738c"></b>Пропущено</div></div>
+<div class="actions"><a class="btn primary" id="again">Пройти заново</a><button class="btn ghost" id="review">Посмотреть ответы</button><a class="btn ghost" href="index.html">Вернуться на главную</a></div></div>
+<div id="reviewBox" hidden><div class="filters"><button class="chip on" data-f="all">Все</button><button class="chip" data-f="wrong">Ошибки</button><button class="chip" data-f="right">Правильные</button><button class="chip" data-f="skip">Пропущенные</button></div><div id="reviewList"></div></div></main>
+<script src="js/result.js"></script></body></html>
